@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muligheter og modenhet – KI-strategi for SSB</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/app.js" defer></script>
+</head>
+<body data-side="muligheter">
+<main>
+<nav class="topp"><a href="index.html">Forside</a><a href="muligheter.html" aria-current="page">1 · Muligheter</a><a href="prioritering.html">2 · Prioritering</a><a href="implementering.html">3 · Fra pilot til drift</a></nav>
+
+<div class="kolonne">
+<div class="kapittelnr">Del 1 av 3</div>
+<h1>Analyse av muligheter og modenhet</h1>
+<p class="ingress">Første del av strategien skal vise hvor KI kan gi SSB verdi, og hvor moden organisasjonen er til å ta den ut.</p>
+<p>Jeg bruker to modeller. <em>KI-kartet</em> viser hvor KI faktisk brukes i SSB i dag, og bygger på kartleggingen av KI-anvendelser vi har gjort i forbindelse med AI Act. <em>KI-trappen</em> beskriver modning i sju trinn. På trinn 5 er KI blitt en del av fag og produksjon.</p>
+<p>Min hypotese er at SSB ikke står på ett trinn, men på mange samtidig. Forskjellene mellom fagområdene er kanskje viktigere for strategien enn gjennomsnittet.</p>
+</div>
+<figure>
+<svg viewBox="0 0 960 380" role="img" aria-label="KI-trappen: sju trinn for modning. Trinn 5 er KI i fag og produksjon. Prikker på ulike trinn viser at seksjonene står ulike steder."><style>
+ .t{font-family:"ET Book",Georgia,serif;fill:#111111} .i{font-style:italic} .g{fill:#6b6b66} .r{fill:#a00000} .l{fill:#c4c4bc}
+</style>
+<path d="M110,340 L110,304 L184,304 L184,268 L258,268 L258,232 L332,232 L332,196 L406,196 L406,160 L480,160 L480,124 L554,124 L554,88 L628,88" fill="none" stroke="#111111" stroke-width="1.6"/><text class="t g" x="147" y="328" text-anchor="middle" font-size="15">1</text><text class="t g" x="221" y="292" text-anchor="middle" font-size="15">2</text><text class="t g" x="295" y="256" text-anchor="middle" font-size="15">3</text><text class="t g" x="369" y="220" text-anchor="middle" font-size="15">4</text><text class="t g" x="443" y="184" text-anchor="middle" font-size="15">5</text><text class="t g" x="517" y="148" text-anchor="middle" font-size="15">6</text><text class="t g" x="591" y="112" text-anchor="middle" font-size="15">7</text><circle cx="129" cy="294" r="5" fill="#6b6b66"/><circle cx="207" cy="258" r="5" fill="#6b6b66"/><circle cx="237" cy="258" r="5" fill="#6b6b66"/><circle cx="295" cy="222" r="5" fill="#6b6b66"/><circle cx="379" cy="186" r="5" fill="#6b6b66"/><circle cx="435" cy="150" r="5" fill="#6b6b66"/>
+<line x1="488" y1="160" x2="658" y2="160" stroke="#c4c4bc" stroke-dasharray="2 5"/>
+<text class="t i g" x="668" y="166" font-size="18">trinn 5: KI i fag og produksjon</text>
+<text class="t i g" x="668" y="274" font-size="18">hypotese: seksjonene står på ulike trinn</text>
+<text class="t i g" x="98" y="362" font-size="18" text-anchor="end">KI-trappen</text>
+</svg>
+<figcaption>KI-trappen beskriver modning i sju trinn. Prikkene er ikke data, men en hypotese: SSB står ikke på ett trinn, men på mange samtidig.</figcaption>
+</figure>
+<div class="kolonne"><h2>Spørsmål til deg</h2></div>
+<div class="sporsmal" data-id="m1" data-type="tekst">
+  <label for="m1"><span class="qnr">1</span>Hvor ser du de største mulighetene for KI i SSB de neste tre årene?</label><p class="hjelp">Tenk gjerne på statistikkproduksjon, metode, formidling, IT og styring – og på hva som styrker samfunnsoppdraget, ikke bare hva som sparer tid.</p>
+  <textarea id="m1" rows="4"></textarea>
+</div>
+<div class="sporsmal" data-id="m2" data-type="tekst">
+  <label for="m2"><span class="qnr">2</span>Hvor står ditt område på trappen i dag, og hva hindrer neste trinn?</label>
+  <textarea id="m2" rows="4"></textarea>
+</div>
+<div class="sporsmal" data-id="m3" data-type="tekst">
+  <label for="m3"><span class="qnr">3</span>Hvilke muligheter tror du vi undervurderer – og hvilke overvurderer vi?</label>
+  <textarea id="m3" rows="4"></textarea>
+</div>
+<div class="sporsmal" data-id="m4" data-type="tekst">
+  <label for="m4"><span class="qnr">4</span>Hva vet vi for lite om til å vurdere modenheten riktig?</label><p class="hjelp">Kartleggingen viser det som er meldt inn. Hva viser den ikke?</p>
+  <textarea id="m4" rows="4"></textarea>
+</div>
+<div class="sporsmal" data-id="m5" data-type="tekst">
+  <label for="m5"><span class="qnr">5</span>Er det noe annet du vil si om denne delen?</label>
+  <textarea id="m5" rows="4"></textarea>
+</div>
+<p class="liten" id="teller"></p>
+<p class="neste"><a href="prioritering.html">Videre til prioritering →</a></p>
+
+<section class="avsender">
+  <h2>Når du er ferdig</h2>
+  <p class="liten">Knappen samler svarene fra alle tre sidene i én tekst. Send den til meg på e-post eller i Teams. Du kan svare på så mye eller så lite du vil.</p>
+  <div class="felt"><label for="navn">Navn</label><input type="text" id="navn" autocomplete="name"></div>
+  <div class="felt"><label for="rolle">Rolle eller enhet</label><input type="text" id="rolle" autocomplete="organization-title"></div>
+  <label class="avkrysning"><input type="checkbox" id="sitat"> Du kan sitere meg med navn i oppgaven</label>
+  <div class="knapper">
+    <button id="lag" type="button">Lag innspill i markdown</button>
+    <button id="tom" type="button" class="sekundar">Slett mine svar</button>
+  </div>
+  <div id="utdata">
+    <textarea readonly aria-label="Innspillene dine i markdown"></textarea>
+    <div class="knapper">
+      <button id="kopier" type="button">Kopier</button>
+      <button id="last-ned" type="button">Last ned .md</button>
+      <button id="epost" type="button">Send på e-post</button>
+    </div>
+  </div>
+  <p class="melding" id="melding" aria-live="polite"></p>
+</section>
+
+
+<footer>Thomas Bjørnskau · desember 2026 · Arbeidsutkast til KI-strategi, NHH KI og teknologistrategi.<br>
+Svarene dine lagres bare i din egen nettleser til du selv sender dem.</footer>
+</main>
+</body>
+</html>
