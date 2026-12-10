@@ -3,7 +3,7 @@
    Ingen data sendes noe sted automatisk. */
 
 // Sett inn e-postadressen innspillene skal sendes til:
-const MOTTAKER = "";
+const MOTTAKER = "thb@ssb.no";
 const EMNE = "Innspill til KI-strategien for SSB";
 
 const PREFIKS = "ki-strategi-innspill:v1:";
