@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Innspill – KI-strategi for SSB</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/app.js" defer></script>
+</head>
+<body>
+<main>
+<nav class="topp"><a href="index.html" aria-current="page">Forside</a><a href="muligheter.html">1 · Muligheter</a><a href="prioritering.html">2 · Prioritering</a><a href="implementering.html">3 · Fra pilot til drift</a></nav>
+
+<h1>Innspill til KI-strategien for SSB</h1>
+<div class="kolonne">
+<p class="ingress">Jeg skriver en KI-strategi for SSB som en del av masterstudiet KI og teknologistrategi ved NHH. Den er ikke ferdig, og den blir bedre hvis dere som kjenner SSB fra ulike ståsteder, utfordrer den.</p>
+</div>
+<figure>
+<video controls preload="metadata" poster="assets/film-plakat.jpg" src="assets/film.mp4"></video>
+<figcaption>Kortfilm, fire minutter: nøkkelspørsmålene, de fem delene av strategien og de tre der jeg ber om innspill.</figcaption>
+</figure>
+<div class="kolonne">
+<h2>To nøkkelspørsmål</h2>
+<div class="nokkel">
+<p data-nr="1">Når tekst, tall og bilder kan lages i ubegrenset mengde – hva er da verdien av et tall noen står inne for?</p>
+<p data-nr="2">Er KI en trussel mot tilliten til SSB – eller grunnen til at tilliten blir viktigere enn noen gang?</p>
+</div>
+<p>Strategien er et forsøk på å svare på disse to spørsmålene for SSB. Den har fem deler, og hver av dem bygger på en modell jeg har utviklet underveis i studiet og i arbeidet med KI i SSB.</p>
+<h2>Fem deler – tre der jeg trenger deg</h2>
+<ol class="omrader">
+<li><span class="nr">1</span><span><a href="muligheter.html">Analyse av KI-muligheter og modenhet</a><span class="status" data-side="muligheter"></span></span><span class="modell">KI-kartet og KI-trappen</span></li>
+<li><span class="nr">2</span><span><a href="prioritering.html">Prioriterte initiativer med business case</a><span class="status" data-side="prioritering"></span></span><span class="modell">mulig · ønskelig · prioritert</span></li>
+<li><span class="nr">3</span><span><a href="implementering.html">Implementeringsplan: fra pilot til drift</a><span class="status" data-side="implementering"></span></span><span class="modell">KI-sandkassen og beslutningsporten</span></li>
+<li class="dempet"><span class="nr">4</span><span>Plan for organisatorisk endring</span><span class="modell">fra sandkasse til fag i førersetet</span></li>
+<li class="dempet"><span class="nr">5</span><span>Styring og etiske retningslinjer</span><span class="modell">KI-kompasset og AI Act-kartleggingen</span></li>
+</ol>
+<p class="liten">Del 4 og 5 er ikke med i denne runden.</p>
+<h2>Slik gir du innspill</h2>
+<p>Hver av de tre sidene har en kort innledning, en figur og noen spørsmål. Svar på det du har lyst til – korte svar holder, og uenighet er særlig velkommen. Regn med ti minutter per side.</p>
+<p>Svarene lagres bare i din egen nettleser mens du arbeider. Når du er ferdig, lager du én samlet tekst med knappen nederst og sender den til meg.</p>
+<p class="neste"><a href="muligheter.html">Begynn med muligheter →</a></p>
+</div>
+
+<section class="avsender">
+  <h2>Når du er ferdig</h2>
+  <p class="liten">Knappen samler svarene fra alle tre sidene i én tekst. Send den til meg på e-post eller i Teams. Du kan svare på så mye eller så lite du vil.</p>
+  <div class="felt"><label for="navn">Navn</label><input type="text" id="navn" autocomplete="name"></div>
+  <div class="felt"><label for="rolle">Rolle eller enhet</label><input type="text" id="rolle" autocomplete="organization-title"></div>
+  <label class="avkrysning"><input type="checkbox" id="sitat"> Du kan sitere meg med navn i oppgaven</label>
+  <div class="knapper">
+    <button id="lag" type="button">Lag innspill i markdown</button>
+    <button id="tom" type="button" class="sekundar">Slett mine svar</button>
+  </div>
+  <div id="utdata">
+    <textarea readonly aria-label="Innspillene dine i markdown"></textarea>
+    <div class="knapper">
+      <button id="kopier" type="button">Kopier</button>
+      <button id="last-ned" type="button">Last ned .md</button>
+      <button id="epost" type="button">Send på e-post</button>
+    </div>
+  </div>
+  <p class="melding" id="melding" aria-live="polite"></p>
+</section>
+
+
+<footer>Thomas Bjørnskau · desember 2026 · Arbeidsutkast til KI-strategi, NHH KI og teknologistrategi.<br>
+Svarene dine lagres bare i din egen nettleser til du selv sender dem.</footer>
+</main>
+</body>
+</html>
