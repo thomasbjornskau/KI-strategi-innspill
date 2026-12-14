@@ -31,12 +31,13 @@ function slett(nokkel) {
 
 // ---------- bygg vurderingsskalaer fra enkel markup ----------
 function byggSkalaer() {
-  document.querySelectorAll('.sporsmal[data-type="skala"], .sporsmal[data-type="nivaa"]').forEach((boks) => {
+  document.querySelectorAll('.sporsmal[data-type="skala"], .sporsmal[data-type="nivaa"], .sporsmal[data-type="trinn"]').forEach((boks) => {
     const id = boks.dataset.id;
-    const valg = boks.dataset.type === "skala" ? ["1", "2", "3", "4", "5"] : ["Må", "Bør", "Ikke nødvendig"];
+    const valg = { skala: ["1", "2", "3", "4", "5"], nivaa: ["Må", "Bør", "Ikke nødvendig"],
+      trinn: ["1", "2", "3", "4", "5", "6", "7", "8"] }[boks.dataset.type];
     const liste = boks.querySelector("ul.kriterier");
     const grid = document.createElement("div");
-    grid.className = "skala" + (boks.dataset.type === "nivaa" ? " nivaa" : "");
+    grid.className = "skala" + (boks.dataset.type === "nivaa" ? " nivaa" : "") + (boks.dataset.type === "trinn" ? " trinnvalg" : "");
     grid.setAttribute("role", "group");
     liste.querySelectorAll("li").forEach((li) => {
       const k = li.dataset.k;
@@ -164,7 +165,7 @@ function lagMarkdown() {
       if (post.type === "tekst") {
         ut.push(post.verdi, "");
       } else {
-        const hode = post.type === "skala" ? "Vekt (1–5)" : "Krav før drift";
+        const hode = { skala: "Vekt (1–5)", nivaa: "Krav før drift", trinn: "Trinn på KI-trappen (1–8)" }[post.type];
         ut.push(`| Kriterium | ${hode} |`, "|---|---|");
         post.verdi.filter((r) => r.verdi).forEach((r) => ut.push(`| ${r.kriterium} | ${r.verdi} |`));
         if (post.type === "skala") ut.push("", "_1 = lite viktig, 5 = avgjørende_");
