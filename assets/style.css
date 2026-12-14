@@ -130,3 +130,17 @@ footer { margin-top: 5rem; font-size: .95rem; color: var(--graa); font-style: it
 /* neste side */
 .neste { margin-top: 3rem; font-size: 1.25rem; font-style: italic; }
 .neste a { color: var(--rod); }
+
+/* KI-trappen: trinn for trinn */
+ol.trinn { list-style: none; padding: 0; margin: 1rem 0 2rem; }
+ol.trinn li { display: grid; grid-template-columns: 2.2rem 1fr; padding: .9rem 0; border-top: 1px solid #ecece4; }
+ol.trinn li:nth-child(n+6) .navn::after { content: " · agentisk KI"; color: var(--graa); font-size: 1rem; }
+ol.trinn .nr { color: var(--rod); font-style: italic; font-size: 1.3rem; }
+ol.trinn .navn { font-style: italic; font-size: 1.4rem; margin-bottom: .2rem; }
+ol.trinn p { font-size: 1.15rem; margin: 0 0 .3rem; }
+ol.trinn p.eks { color: var(--graa); font-size: 1.05rem; }
+ul.lesing { padding-left: 1.2rem; }
+ul.lesing li { font-size: 1.2rem; margin-bottom: .6rem; }
+ul.lesing strong { font-weight: normal; font-style: italic; }
+.skala.trinnvalg .valg { flex-wrap: wrap; }
+.skala.trinnvalg .valg span { width: 1.75rem; height: 1.75rem; line-height: 1.75rem; }
